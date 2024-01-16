@@ -42,6 +42,6 @@
   <br>
   <br>
   </p>
-  ![](https://github.com/is-asao-kdl/example/wiki/img/any.png)
+  <img alt="タイトル" src="https://github.com/is-asao-kdl/example/wiki/img/any.png" />
 </body>
 </html>
