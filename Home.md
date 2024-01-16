@@ -37,11 +37,22 @@
   <br>***事前にdocker desktopを立ち上げておく
   <br>***立ち上げて以降，docker desktopを起動し，coco-annotatorのコンテナをrunするとすぐ作業ができる。
   <br>ブラウザから[http://localhost:5000]へ接続し，起動したら、ユーザ名、パスワードを入力して、ユーザ登録[Registar]する
-  <br>
-  <br>
-  <br>
-  <br>
-  </p>
+  <br>Datasetsにて、[Create]ボタンを押下します。
   <img alt="タイトル" src="https://github.com/is-asao-kdl/example/wiki/img/any.png" />
+  <br>Dataset Name：test-wikiと入力します。
+  <br>Default Categories：kapibaraと入力し、カテゴリを作成します。
+  <br>最後に[Create Dataset]ボタンを押下します。
+  <img alt="タイトル" src="https://github.com/is-asao-kdl/example/wiki/img/2.png" />
+  <img alt="タイトル" src="https://github.com/is-asao-kdl/example/wiki/img/4.png" />
+  <br>
+  <br>画像の登録は、エクスプローラから実施します
+  <br>画像の置き場所は、「/home/{username}/coco-annotator/datasets/test-wiki」配下となります。
+  <br>
+  <br>coco-annotarorの「Scan」ボタン、もしくは「test-wiki」と書かれたところをクリックして、配置した画像データを読み込みます（リロードします）。
+  <img alt="タイトル" src="https://github.com/is-asao-kdl/example/wiki/img/5.png" />
+  <br>
+  <br>画像にアノテーションを付け終えたら、「DataSets」に戻り,ここで、「︙」をクリックして、「Download COCO」を選択するとローカルPCにダウンロードすることができます。
+  <img alt="タイトル" src="https://github.com/is-asao-kdl/example/wiki/img/6.png" />
+  </p>
 </body>
 </html>
