@@ -37,10 +37,11 @@
   <br>***事前にdocker desktopを立ち上げておく
   <br>***立ち上げて以降，docker desktopを起動し，coco-annotatorのコンテナをrunするとすぐ作業ができる。
   <br>ブラウザから[http://localhost:5000]へ接続し，起動したら、ユーザ名、パスワードを入力して、ユーザ登録[Registar]する
-  <br>![](https://github.com/is-asao-kdl/example/wiki/img/any.png)
+  <br>
   <br>
   <br>
   <br>
   </p>
+  ![](https://github.com/is-asao-kdl/example/wiki/img/any.png)
 </body>
 </html>
